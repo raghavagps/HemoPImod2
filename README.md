@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧬 HemoPI-MOD2
+# 🧬 HemoPImod2
 
 **Prediction of Hemolytic Potency (HC50) & Design of Chemically Modified Peptides**
 
@@ -16,7 +16,7 @@
 ---
 
 ## 📚 Reference
-> **Rathore AS et al.** *HemoPI-MOD2: Prediction of Hemolytic Potency (HC50) of Chemically Modified Peptides.* **#Coming Soon#**
+> **Anand Singh Rathore, Dev Raj Verma, Sahil Raina, Gajendra P.S. Raghava bioRxiv 2026.12.09.772544; doi: https://doi.org/10.64898/2026.12.09.772544**
 
 ---
 
@@ -32,13 +32,13 @@ Three complementary models are offered—each taking a distinct view of the pept
 - 📖 **Citation:** Please cite the publication above for complete details, including the underlying algorithms.
 
 ### Zenodo
-[![Zenodo](https://img.shields.io/badge/Zenodo-Coming%20Soon-024CAD?style=flat-square&logo=zenodo&logoColor=white)](#zenodo) *Coming soon...*
+[![Zenodo](https://img.shields.io/badge/Zenodo-Coming%20Soon-024CAD?style=flat-square&logo=zenodo&logoColor=white)](#zenodo) *[HemoPImod2](https://zenodo.org/records/25274374)*
 
 ---
 
 ## 🌐 Available Platforms & Distribution Channels
 
-Access **HemoPI-MOD2** across multiple platforms depending on your workflow:
+Access **HemoPImod2** across multiple platforms depending on your workflow:
 
 | Platform | Best For | Link / Quick Command |
 | :--- | :--- | :--- |
@@ -51,7 +51,7 @@ Access **HemoPI-MOD2** across multiple platforms depending on your workflow:
 
 ---
 
-### 🖼️ HemoPI-MOD2 Workflow Representation
+### 🖼️ HemoPImod2 Workflow Representation
 
 <div align="center">
   <img src="data/Figure1.jpg" alt="HemoPI-MOD2 Workflow" width="85%">
@@ -126,8 +126,8 @@ docker run --rm -v $(pwd):/data drv01/hemopimod2:latest -i /data/example_sequenc
 
 ### ☁️ Google Colab (No Local Installation)
 
-Run the complete **HemoPI-MOD2** interactive demo notebook directly in your browser on free cloud compute:
-- 👉 **[Open HemoPI-MOD2 Demo in Google Colab](https://colab.research.google.com/github/raghavagps/HemoPImod2/blob/main/HemoPIMOD2_Demo.ipynb)**
+Run the complete **HemoPImod** interactive demo notebook directly in your browser on free cloud compute:
+- 👉 **[Open HemoPImod2 Demo in Google Colab](https://colab.research.google.com/github/raghavagps/HemoPImod2/blob/main/HemoPIMOD2_Demo.ipynb)**
 
 ---
 
@@ -333,7 +333,7 @@ Results are saved in **CSV format** (`output.csv` by default).
 
 <div align="center">
 
-🚀 **Start predicting and designing hemolytic peptides with HemoPI-MOD2 today!**
+🚀 **Start predicting and designing hemolytic peptides with HemoPImod2 today!**
 
 [![Web Server](https://img.shields.io/badge/Web%20Server-Launch-blue?style=flat-square)](https://webs.iiitd.edu.in/raghava/hemopimod2)
 [![Google Colab](https://img.shields.io/badge/Google%20Colab-Open%20Demo-orange?style=flat-square)](https://colab.research.google.com/github/raghavagps/HemoPImod2/blob/main/HemoPIMOD2_Demo.ipynb)
