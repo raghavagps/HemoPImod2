@@ -9,7 +9,7 @@
 [![PyPI](https://img.shields.io/badge/PyPI-hemopimod2-3775A9?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/hemopimod2/)
 [![Anaconda](https://img.shields.io/badge/Anaconda-drv01%2Fhemopimod2-44A833?style=for-the-badge&logo=anaconda&logoColor=white)](https://anaconda.org/channels/drv01/packages/hemopimod2/overview)
 [![Docker](https://img.shields.io/badge/Docker-drv01%2Fhemopimod2-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://hub.docker.com/repository/docker/drv01/hemopimod2/general)
-[![Zenodo](https://img.shields.io/badge/Zenodo-Archive%20(Coming%20Soon)-024CAD?style=for-the-badge&logo=zenodo&logoColor=white)](#zenodo)
+[![Zenodo](https://img.shields.io/badge/Zenodo-Archive%20(Coming%20Soon)-024CAD?style=for-the-badge&logo=zenodo&logoColor=white)](https://zenodo.org/records/25274374))
 
 </div>
 
