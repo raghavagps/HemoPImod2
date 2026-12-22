@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧬 HemoPImod2
+#  HemoPImod2
 
 **Prediction of Hemolytic Potency (HC50) & Design of Chemically Modified Peptides**
 
