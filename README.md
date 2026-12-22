@@ -22,7 +22,7 @@
 
 ## 📌 Introduction
 
-**HemoPI-MOD2** is developed to help researchers estimate the hemolytic activity of peptides before synthesis. It predicts **$\text{HC}_{50}$**, the concentration causing 50% hemolysis, as a continuous regression value rather than a bare hemolytic/non-hemolytic call, so analogues can be quantitatively ranked against each other.
+**HemoPImod2** is developed to help researchers estimate the hemolytic activity of peptides before synthesis. It predicts **$\text{HC}_{50}$**, the concentration causing 50% hemolysis, as a continuous regression value rather than a bare hemolytic/non-hemolytic call, so analogues can be quantitatively ranked against each other.
 
 Modified peptides are first-class input: N-terminal acetylation, C-terminal amidation, head-to-tail cyclization, D-amino acids, and non-natural residues are all expressed in **MAP notation** and directly utilized by the models.
 
